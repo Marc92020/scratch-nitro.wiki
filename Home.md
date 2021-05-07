@@ -1,0 +1,1 @@
+Welcome to the Scratch Nitro extension wiki! Here you can find more information than in the README.md file!
