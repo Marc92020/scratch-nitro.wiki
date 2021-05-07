@@ -1,0 +1,1 @@
+From the Scratch Nitro extension documentation wiki.
