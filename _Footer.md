@@ -1,1 +1,1 @@
-From the Scratch Nitro extension documentation wiki.
+Scratch Nitro extension wiki.
